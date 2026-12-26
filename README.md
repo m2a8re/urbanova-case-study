@@ -1,3 +1,10 @@
+<p align="center">
+<a href="https://mariam-salem.vercel.app/#urbanova"><img src="https://img.shields.io/badge/Portfolio-17386F?style=for-the-badge" alt="Portfolio"></a>
+<a href="https://github.com/m2a8re"><img src="https://img.shields.io/badge/GitHub%20profile-2B55AB?style=for-the-badge" alt="GitHub profile"></a>
+<a href="https://github.com/m2a8re/case-studies"><img src="https://img.shields.io/badge/All%20case%20studies-4C9A2A?style=for-the-badge" alt="All case studies"></a>
+<a href="https://www.linkedin.com/in/mariam-salem-uix"><img src="https://img.shields.io/badge/LinkedIn-2B55AB?style=for-the-badge" alt="LinkedIn"></a>
+</p>
+
 # URBANOVA
 
 **Winner of EGP 90,000 at ICEALEX's Egypt Cities Hackathon** (Impact Edition 2026), and through to Phase 2 of the Global Sustainability Challenge 2026–2027.
